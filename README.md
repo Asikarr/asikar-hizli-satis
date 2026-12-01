@@ -1,0 +1,1 @@
+# asikar-hizli-satis
