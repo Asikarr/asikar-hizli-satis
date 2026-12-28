@@ -4,24 +4,41 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="hoHbV-cNNRaTympFCxH3mXPAD1D2krMAVQhTuv60W6w" />
-  <meta name="description" content="Aşikar Hızlı Satış & Perakende Otomasyonu resmi bilgilendirme ve gizlilik politikası sayfası.">
-  <title>Aşikar Hızlı Satış &amp; Perakende Otomasyonu | Gizlilik Politikası</title>
+  <meta name="description" content="Aşikar Hızlı Satış & Perakende Otomasyonu — Market, bakkal, büfe ve perakende işletmeleri için %100 çevrimdışı çalışan, akıllı barkod tanımalı, Windows 7–11 uyumlu kasa, stok, veresiye ve kâr takip yazılımı. Resmi tanıtım ve gizlilik politikası sayfası.">
+  <meta name="theme-color" content="#070C17">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aşikar Hızlı Satış & Perakende Otomasyonu v3">
+  <meta property="og:description" content="İnternet kesilse bile milisaniyede çalışan yeni nesil kasa, stok ve veresiye programı. Akıllı barkod tanıma, 4 ayrı kasa, net kâr raporu ve Google Drive yedekleme. 15 gün ücretsiz deneyin!">
+  <meta property="og:image" content="images/og-cover.png">
+  <title>Aşikar Hızlı Satış &amp; Perakende Otomasyonu | Resmi Tanıtım &amp; Gizlilik Politikası</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --primary: #2563eb;
-      --primary-dark: #1d4ed8;
-      --primary-light: #eff6ff;
-      --bg-color: #f8fafc;
-      --card-bg: #ffffff;
-      --text-main: #0f172a;
-      --text-muted: #475569;
-      --border-color: #e2e8f0;
-      --success-bg: #f0fdf4;
-      --success-text: #166534;
-      --success-border: #bbf7d0;
+      color-scheme: dark;
+      --bg-base: #070C17;
+      --bg-elevated: #0F172A;
+      --bg-surface: #162033;
+      --bg-surface-hover: #1E293B;
+      --border: rgba(148, 163, 184, 0.18);
+      --border-strong: rgba(148, 163, 184, 0.3);
+      --text-main: #F8FAFC;
+      --text-body: #CBD5E1;
+      --text-muted: #94A3B8;
+      --primary: #4F46E5;
+      --primary-light: #818CF8;
+      --emerald: #10B981;
+      --emerald-light: #34D399;
+      --sky: #38BDF8;
+      --amber: #F59E0B;
+      --danger: #EF4444;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-xl: 0 28px 70px rgba(0, 0, 0, 0.55);
+      --container-max: 1180px;
     }
 
     * {
@@ -30,125 +47,913 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+      overflow-x: clip;
+    }
+
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg-color);
+      font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      background-color: var(--bg-base);
       color: var(--text-main);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
     }
 
-    /* Üst Bilgi (Header) */
-    header {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-      padding: 56px 20px 72px;
+    a {
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Ambient Background */
+    .page-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(79, 70, 229, 0.22) 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(56, 189, 248, 0.14) 0%, transparent 38%),
+        radial-gradient(circle at 80% 78%, rgba(16, 185, 129, 0.15) 0%, transparent 45%),
+        linear-gradient(180deg, #070C17 0%, #0A1120 50%, #070C17 100%);
+    }
+
+    .page-grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      background-image:
+        linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at 50% 25%, black 20%, transparent 80%);
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(7, 12, 23, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 72px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.12);
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #FFFFFF;
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-body);
+      padding: 8px 13px;
+      border-radius: 8px;
+      transition: color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: #FFFFFF;
+      background: rgba(148, 163, 184, 0.12);
+      outline: none;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 11px 20px;
+      border-radius: 11px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-emerald {
+      background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+      color: #FFFFFF;
+      box-shadow: 0 10px 28px rgba(16, 185, 129, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-emerald:hover {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      box-shadow: 0 14px 34px rgba(16, 185, 129, 0.46);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #4F46E5 0%, #4338CA 100%);
+      color: #FFFFFF;
+      box-shadow: 0 10px 26px rgba(79, 70, 229, 0.36);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #4338CA 0%, #3730A3 100%);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: rgba(30, 41, 59, 0.72);
+      border-color: var(--border-strong);
+      color: #F1F5F9;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(51, 65, 85, 0.85);
+      border-color: rgba(148, 163, 184, 0.5);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: rgba(30, 41, 59, 0.7);
+      border: 1px solid var(--border);
+      color: #F8FAFC;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 64px 0 48px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.18fr);
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero-grid > *,
+    .gallery-stage > *,
+    .split-grid > *,
+    .features-grid > *,
+    .metrics-grid > * {
+      min-width: 0;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(79, 70, 229, 0.18);
+      border: 1px solid rgba(129, 140, 248, 0.4);
+      color: #C7D2FE;
+    }
+
+    .pill.emerald {
+      background: rgba(16, 185, 129, 0.15);
+      border-color: rgba(52, 211, 153, 0.42);
+      color: #6EE7B7;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 4vw, 3.3rem);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+      margin-bottom: 18px;
+    }
+
+    .grad-text {
+      background: linear-gradient(95deg, #34D399 0%, #38BDF8 55%, #818CF8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-desc {
+      font-size: 1.06rem;
+      color: var(--text-body);
+      margin-bottom: 26px;
+      max-width: 560px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .hero-cta .btn {
+      padding: 13px 24px;
+      font-size: 0.96rem;
+    }
+
+    .hero-checks {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 16px;
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: #E2E8F0;
+    }
+
+    .hero-checks span {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-checks svg {
+      color: var(--emerald-light);
+      flex-shrink: 0;
+    }
+
+    /* Window Frame Showcase */
+    .win-frame {
+      position: relative;
+      border-radius: 16px;
+      background: #0F172A;
+      border: 1px solid rgba(148, 163, 184, 0.32);
+      box-shadow: var(--shadow-xl), 0 0 70px rgba(79, 70, 229, 0.22);
+      overflow: hidden;
+    }
+
+    .win-bar {
+      height: 32px;
+      background: linear-gradient(180deg, #1E293B 0%, #152033 100%);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 12px;
+      gap: 8px;
+    }
+
+    .win-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .win-dots i {
+      display: block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+    }
+
+    .win-title {
+      flex: 1;
+      min-width: 0;
       text-align: center;
-      border-bottom: 1px solid #334155;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
-    .badge {
+    .zoom-trigger {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: #0F172A;
+      cursor: zoom-in;
+    }
+
+    .zoom-trigger img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .zoom-hint {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: rgba(37, 99, 235, 0.2);
-      border: 1px solid rgba(96, 165, 250, 0.3);
-      color: #93c5fd;
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 5px 14px;
+      padding: 6px 12px;
       border-radius: 999px;
-      margin-bottom: 16px;
-      letter-spacing: 0.3px;
+      background: rgba(7, 12, 23, 0.84);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #F8FAFC;
+      font-size: 0.76rem;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+      opacity: 0.92;
+      transition: transform 0.18s ease, background-color 0.18s ease;
     }
 
-    header h1 {
-      font-size: 2.1rem;
-      font-weight: 700;
+    .zoom-trigger:hover .zoom-hint {
+      transform: scale(1.04);
+      background: rgba(79, 70, 229, 0.92);
+      border-color: rgba(165, 180, 252, 0.6);
+    }
+
+    /* Sectors Strip */
+    .sectors-bar {
+      margin-top: 40px;
+      padding: 16px 22px;
+      border-radius: var(--radius-md);
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sectors-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--emerald-light);
+      text-transform: uppercase;
+    }
+
+    .sectors-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .sector-tag {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #E2E8F0;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+    }
+
+    /* Metrics Strip */
+    .metrics {
+      padding: 20px 0 56px;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .metric-card {
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 20px;
+      text-align: center;
+    }
+
+    .metric-val {
+      font-size: 1.95rem;
+      font-weight: 900;
       letter-spacing: -0.02em;
+      color: #FFFFFF;
+      line-height: 1.15;
+    }
+
+    .metric-val.emerald { color: var(--emerald-light); }
+    .metric-val.sky { color: var(--sky); }
+    .metric-val.amber { color: #FBBF24; }
+    .metric-val.indigo { color: var(--primary-light); }
+
+    .metric-label {
+      margin-top: 6px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* Section Header */
+    section.block {
+      padding: 64px 0;
+    }
+
+    .sec-head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 40px;
+    }
+
+    .sec-kicker {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--emerald-light);
+      margin-bottom: 10px;
+    }
+
+    .sec-head h2 {
+      font-size: clamp(1.65rem, 3vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: #FFFFFF;
+      line-height: 1.18;
       margin-bottom: 12px;
+    }
+
+    .sec-head p {
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+
+    /* Interactive Screenshot Gallery */
+    .gallery-shell {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-xl);
+    }
+
+    .gallery-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .tab-btn {
+      background: rgba(30, 41, 59, 0.7);
+      border: 1px solid var(--border);
+      color: var(--text-body);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 9px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn:hover {
+      background: var(--bg-surface-hover);
+      color: #FFFFFF;
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: linear-gradient(135deg, #4F46E5 0%, #4338CA 100%);
+      border-color: rgba(165, 180, 252, 0.65);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(79, 70, 229, 0.38);
+    }
+
+    .gallery-stage {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.85fr);
+      gap: 26px;
+      align-items: center;
+    }
+
+    .stage-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: rgba(7, 12, 23, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 14px;
+      padding: 14px;
+      min-height: 360px;
+    }
+
+    .stage-visual .win-frame {
+      width: 100%;
+      max-height: 520px;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6);
+    }
+
+    .stage-visual .win-frame.compact {
+      max-width: 520px;
+    }
+
+    .stage-visual img {
+      max-height: 486px;
+      object-fit: contain;
+      margin: 0 auto;
+    }
+
+    .stage-info h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 10px;
       line-height: 1.25;
     }
 
-    header p {
-      max-width: 600px;
-      margin: 0 auto;
-      color: #cbd5e1;
-      font-size: 1.05rem;
+    .stage-info p {
+      font-size: 0.94rem;
+      color: var(--text-body);
+      margin-bottom: 18px;
     }
 
-    /* Ana Konteyner */
-    .container {
-      max-width: 820px;
-      margin: -36px auto 60px;
-      padding: 0 20px;
+    .stage-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
     }
 
-    .card {
-      background: var(--card-bg);
-      border-radius: 16px;
-      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
-      border: 1px solid var(--border-color);
-      padding: 36px;
-      margin-bottom: 24px;
+    .stage-points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #E2E8F0;
     }
 
-    /* Özellik Kartları (Grid) */
+    .stage-points li::before {
+      content: "✓";
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.5);
+      color: var(--emerald-light);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.74rem;
+      font-weight: 900;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Features Grid */
     .features-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      margin-top: 24px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
     }
 
-    .feature-item {
-      background: var(--bg-color);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      padding: 18px;
+    .feat-card {
+      background: rgba(15, 23, 42, 0.76);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      transition: transform 0.18s ease, border-color 0.2s ease, background-color 0.2s ease;
     }
 
-    .feature-icon {
-      width: 36px;
-      height: 36px;
-      background: var(--primary-light);
-      color: var(--primary);
-      border-radius: 8px;
+    .feat-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(129, 140, 248, 0.45);
+      background: rgba(22, 32, 51, 0.9);
+    }
+
+    .feat-card.featured {
+      border-color: rgba(52, 211, 153, 0.42);
+      background: linear-gradient(160deg, rgba(16, 48, 40, 0.36) 0%, rgba(15, 23, 42, 0.88) 100%);
+    }
+
+    .feat-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
+      background: rgba(79, 70, 229, 0.2);
+      border: 1px solid rgba(129, 140, 248, 0.38);
+      color: var(--primary-light);
     }
 
-    .feature-item h3 {
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin-bottom: 6px;
-      color: var(--text-main);
+    .feat-card.featured .feat-icon {
+      background: rgba(16, 185, 129, 0.2);
+      border-color: rgba(52, 211, 153, 0.45);
+      color: var(--emerald-light);
     }
 
-    .feature-item p {
-      font-size: 0.875rem;
+    .feat-card h3 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .feat-card p {
+      font-size: 0.89rem;
       color: var(--text-muted);
-      line-height: 1.5;
+      line-height: 1.55;
     }
 
-    /* Bölüm Başlıkları */
-    .section-header {
+    /* Shortcuts & Hardware Split */
+    .split-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .panel-card {
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .panel-card h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .panel-sub {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .keys-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .key-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: #E2E8F0;
+    }
+
+    kbd {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: #0F172A;
+      border: 1px solid rgba(129, 140, 248, 0.5);
+      box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.45);
+      color: #A5B4FC;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.76rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .hw-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hw-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 13px 15px;
+      border-radius: 12px;
+      background: rgba(30, 41, 59, 0.58);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .hw-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: var(--sky);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .hw-list strong {
+      display: block;
+      font-size: 0.92rem;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+
+    .hw-list span {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.48;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    details.faq-item {
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    details.faq-item[open] {
+      border-color: rgba(129, 140, 248, 0.48);
+    }
+
+    details.faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 22px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-chevron {
+      width: 20px;
+      height: 20px;
+      color: var(--primary-light);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    details.faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-body {
+      padding: 0 22px 20px;
+      color: var(--text-body);
+      font-size: 0.92rem;
+      border-top: 1px solid rgba(148, 163, 184, 0.1);
+      padding-top: 14px;
+    }
+
+    /* Trial CTA Banner */
+    .cta-banner {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(79, 70, 229, 0.28) 100%);
+      border: 1px solid rgba(52, 211, 153, 0.42);
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .cta-banner h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      font-weight: 900;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .cta-banner p {
+      color: #E2E8F0;
+      max-width: 640px;
+      font-size: 0.98rem;
+    }
+
+    /* Privacy Policy Section (Official Google OAuth Compliant) */
+    .privacy-card {
+      max-width: 920px;
+      margin: 0 auto;
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-xl);
+    }
+
+    .privacy-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 12px;
-      padding-bottom: 16px;
-      margin-bottom: 24px;
-      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 18px;
+      margin-bottom: 26px;
+      border-bottom: 1px solid var(--border);
     }
 
-    .section-header h2 {
-      font-size: 1.45rem;
-      font-weight: 700;
-      color: var(--text-main);
+    .privacy-header h2 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: #FFFFFF;
       display: flex;
       align-items: center;
       gap: 10px;
@@ -156,60 +961,74 @@
 
     .last-updated {
       font-size: 0.8rem;
-      color: var(--text-muted);
-      background: var(--bg-color);
-      padding: 4px 10px;
-      border-radius: 6px;
-      border: 1px solid var(--border-color);
+      font-weight: 600;
+      color: var(--text-body);
+      background: rgba(30, 41, 59, 0.9);
+      padding: 5px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
     }
 
-    /* Politika Maddeleri */
     .policy-block {
-      margin-bottom: 24px;
+      margin-bottom: 26px;
     }
 
-    .policy-block:last-child {
-      margin-bottom: 0;
+    .policy-block:last-of-type {
+      margin-bottom: 28px;
     }
 
     .policy-block h3 {
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: var(--text-main);
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: #FFFFFF;
       margin-bottom: 8px;
     }
 
     .policy-block p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
+      color: var(--text-body);
+      font-size: 0.94rem;
       margin-bottom: 10px;
     }
 
-    code {
-      background: var(--primary-light);
-      color: var(--primary-dark);
-      padding: 2px 7px;
-      border-radius: 5px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.85em;
+    .policy-block a {
+      color: var(--sky);
+      text-decoration: underline;
+      text-underline-offset: 3px;
       font-weight: 600;
     }
 
+    .policy-block a:hover {
+      color: #BAE6FD;
+    }
+
+    code {
+      background: rgba(79, 70, 229, 0.22);
+      border: 1px solid rgba(129, 140, 248, 0.35);
+      color: #C7D2FE;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.84em;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
     .highlight-box {
-      background: var(--success-bg);
-      border: 1px solid var(--success-border);
-      color: var(--success-text);
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.42);
+      color: #D1FAE5;
       border-radius: 12px;
       padding: 16px 20px;
       font-size: 0.92rem;
       display: flex;
       gap: 12px;
       align-items: flex-start;
-      margin: 20px 0;
+      margin: 16px 0;
     }
 
     .highlight-box svg {
       flex-shrink: 0;
+      color: var(--emerald-light);
       margin-top: 2px;
     }
 
@@ -220,25 +1039,24 @@
 
     ul.policy-list li {
       position: relative;
-      padding-left: 22px;
+      padding-left: 20px;
       margin-bottom: 8px;
-      color: var(--text-muted);
-      font-size: 0.95rem;
+      color: var(--text-body);
+      font-size: 0.93rem;
     }
 
     ul.policy-list li::before {
       content: "•";
-      color: var(--primary);
-      font-weight: bold;
+      color: var(--emerald-light);
+      font-weight: 900;
       position: absolute;
-      left: 6px;
+      left: 5px;
     }
 
-    /* İletişim Alanı */
     .contact-card {
-      background: linear-gradient(to right, #eff6ff, #f8fafc);
-      border: 1px solid #bfdbfe;
-      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(79, 70, 229, 0.16) 0%, rgba(15, 23, 42, 0.9) 100%);
+      border: 1px solid rgba(129, 140, 248, 0.36);
+      border-radius: var(--radius-md);
       padding: 24px;
       display: flex;
       align-items: center;
@@ -249,167 +1067,1042 @@
 
     .contact-info h3 {
       font-size: 1.05rem;
-      font-weight: 600;
-      color: var(--text-main);
+      font-weight: 700;
+      color: #FFFFFF;
       margin-bottom: 4px;
     }
 
     .contact-info p {
       font-size: 0.9rem;
-      color: var(--text-muted);
+      color: var(--text-body);
     }
 
-    .btn-mail {
-      display: inline-flex;
+    /* Native Lightbox Dialog */
+    dialog.lightbox {
+      margin: auto;
+      padding: 0;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      border-radius: 16px;
+      background: #0F172A;
+      color: #F8FAFC;
+      max-width: min(94vw, 1320px);
+      max-height: 92vh;
+      box-shadow: 0 36px 90px rgba(0, 0, 0, 0.85);
+      overflow: hidden;
+    }
+
+    dialog.lightbox::backdrop {
+      background: rgba(4, 7, 15, 0.84);
+      backdrop-filter: blur(8px);
+    }
+
+    .lb-head {
+      display: flex;
       align-items: center;
-      gap: 8px;
-      background: var(--primary);
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 500;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      background: #162033;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lb-title {
       font-size: 0.9rem;
-      padding: 10px 18px;
+      font-weight: 700;
+      color: #F8FAFC;
+    }
+
+    .lb-close {
+      background: rgba(239, 68, 68, 0.16);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      color: #FCA5A5;
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 6px 12px;
       border-radius: 8px;
-      transition: background-color 0.2s ease;
+      cursor: pointer;
     }
 
-    .btn-mail:hover {
-      background: var(--primary-dark);
+    .lb-close:hover {
+      background: rgba(239, 68, 68, 0.3);
+      color: #FFFFFF;
     }
 
-    /* Alt Bilgi (Footer) */
+    .lb-body {
+      padding: 12px;
+      background: #070C17;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .lb-body img {
+      max-height: calc(92vh - 78px);
+      width: auto;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    /* Footer */
     footer {
-      text-align: center;
-      color: #64748b;
-      font-size: 0.85rem;
-      padding-bottom: 40px;
+      border-top: 1px solid var(--border);
+      padding: 34px 0 44px;
+      margin-top: 40px;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: var(--text-body);
+      font-weight: 600;
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+    }
+
+    /* Mobile Drawer */
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      padding: 12px 24px 18px;
+      border-top: 1px solid var(--border);
+      background: rgba(7, 12, 23, 0.96);
+    }
+
+    .mobile-nav.open {
+      display: flex;
+    }
+
+    .mobile-nav a {
+      text-decoration: none;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      color: var(--text-body);
+    }
+
+    .mobile-nav a:hover {
+      background: rgba(30, 41, 59, 0.8);
+      color: #FFFFFF;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .gallery-stage {
+        grid-template-columns: 1fr;
+      }
+      .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .split-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .nav-links,
+      .nav-actions .btn-emerald {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .metrics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
 
     @media (max-width: 600px) {
-      header {
-        padding: 40px 16px 60px;
+      .container {
+        padding: 0 16px;
       }
-      header h1 {
-        font-size: 1.65rem;
+      .nav-inner {
+        gap: 10px;
+        min-height: 64px;
       }
-      .card {
-        padding: 24px 20px;
+      .brand img {
+        width: 36px;
+        height: 36px;
       }
-      .contact-card {
-        flex-direction: column;
-        align-items: flex-start;
+      .brand-text strong {
+        font-size: 0.9rem;
       }
+      .brand-text span {
+        font-size: 0.65rem;
+      }
+      .pill {
+        font-size: 0.72rem;
+        padding: 5px 11px;
+      }
+      .hero {
+        padding: 32px 0 28px;
+      }
+      .hero-desc {
+        font-size: 0.96rem;
+      }
+      .hero-cta .btn {
+        width: 100%;
+      }
+      .hero-checks {
+        grid-template-columns: 1fr;
+      }
+      .metric-card {
+        padding: 16px 12px;
+      }
+      .metric-val {
+        font-size: 1.55rem;
+      }
+      .metric-label {
+        font-size: 0.76rem;
+      }
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+      .keys-grid {
+        grid-template-columns: 1fr;
+      }
+      .gallery-shell,
+      .panel-card,
+      .privacy-card,
+      .cta-banner {
+        padding: 20px 16px;
+      }
+      .stage-visual {
+        min-height: 200px;
+        padding: 8px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
 <body>
+  <div class="page-bg" aria-hidden="true"></div>
+  <div class="page-grid" aria-hidden="true"></div>
 
-  <header>
-    <div class="badge">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-      Resmi Uygulama &amp; Gizlilik Bildirimi
+  <!-- Üst Gezinme Çubuğu -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#ust">
+        <img src="images/logo.png" alt="Aşikar Hızlı Satış Logosu" width="42" height="42">
+        <div class="brand-text">
+          <strong>AŞİKAR HIZLI SATIŞ v3</strong>
+          <span>Perakende POS &amp; Stok Otomasyonu</span>
+        </div>
+      </a>
+
+      <nav aria-label="Ana menü">
+        <ul class="nav-links">
+          <li><a href="#ekran-goruntuleri">Ekranlar</a></li>
+          <li><a href="#ozellikler">Özellikler</a></li>
+          <li><a href="#donanim">Kısayol &amp; Donanım</a></li>
+          <li><a href="#sss">SSS</a></li>
+          <li><a href="#gizlilik-politikasi">Gizlilik Politikası</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="mailto:furkanislam100@gmail.com?subject=A%C5%9Fikar%20H%C4%B1zl%C4%B1%20Sat%C4%B1%C5%9F%20-%2015%20G%C3%BCn%20%C3%9Ccretsiz%20Deneme%20Talebi" class="btn btn-emerald">
+          15 Gün Ücretsiz Dene
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü aç veya kapat" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
     </div>
-    <h1>Aşikar Hızlı Satış &amp; Perakende Otomasyonu</h1>
-    <p>Perakende işletmeler, marketler ve bakkallar için geliştirilmiş; çevrimdışı çalışabilen hızlı, güvenilir masaüstü barkodlu satış ve stok takip yazılımı.</p>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#ekran-goruntuleri">Gerçek Ekran Görüntüleri</a>
+      <a href="#ozellikler">Öne Çıkan Özellikler</a>
+      <a href="#donanim">Kısayollar &amp; Donanım</a>
+      <a href="#sss">Sık Sorulan Sorular</a>
+      <a href="#gizlilik-politikasi">Gizlilik Politikası</a>
+      <a href="mailto:furkanislam100@gmail.com?subject=A%C5%9Fikar%20H%C4%B1zl%C4%B1%20Sat%C4%B1%C5%9F%20-%2015%20G%C3%BCn%20%C3%9Ccretsiz%20Deneme%20Talebi" class="btn btn-emerald" style="margin-top:8px;">15 Gün Ücretsiz Deneme Talep Et</a>
+    </div>
   </header>
 
-  <main class="container">
-    
-    <!-- Uygulama Özeti -->
-    <section class="card">
-      <h2 style="font-size: 1.25rem; margin-bottom: 8px;">Uygulama Hakkında</h2>
-      <p style="color: var(--text-muted); font-size: 0.95rem;">
-        <strong>Aşikar Hızlı Satış</strong>, kasa işlemlerini hızlandırmak ve stok yönetimini kolaylaştırmak amacıyla geliştirilmiş yerel (Windows masaüstü) bir otomasyon sistemidir. Tüm ticari verileriniz kendi bilgisayarınızdaki yerel SQLite veritabanında güvenle saklanır.
-      </p>
-
-      <div class="features-grid">
-        <div class="feature-item">
-          <div class="feature-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12"/></svg>
-          </div>
-          <h3>Hızlı Barkod Satış</h3>
-          <p>Klavye kısayolları ve barkod okuyucu uyumuyla saniyeler içinde kesintisiz kasa işlemi.</p>
-        </div>
-
-        <div class="feature-item">
-          <div class="feature-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-          </div>
-          <h3>Yerel &amp; Çevrimdışı Veri</h3>
-          <p>İnternet kesintilerinden etkilenmeden yerel SQLite veritabanı üzerinde tam performans.</p>
-        </div>
-
-        <div class="feature-item">
-          <div class="feature-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
-          </div>
-          <h3>İsteğe Bağlı Bulut Yedek</h3>
-          <p>Kendi Google Drive hesabınıza otomatik veya tek tıkla güvenli veritabanı yedekleme.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Gizlilik Politikası -->
-    <section class="card">
-      <div class="section-header">
-        <h2>
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          Gizlilik Politikası
-        </h2>
-        <span class="last-updated">Son Güncelleme: Aralık 2026</span>
-      </div>
-
-      <div class="policy-block">
-        <h3>1. Veri Toplama ve Yerel Depolama</h3>
-        <p>
-          Aşikar Hızlı Satış, "önce yerel" (local-first) mimariyle çalışır. Ürünleriniz, satış kayıtlarınız, stok hareketleriniz ve müşteri/veresiye bilgileriniz yalnızca sizin bilgisayarınızdaki yerel SQLite veritabanında tutulur. Geliştiriciye ait herhangi bir harici sunucuya veri aktarımı yapılmaz.
-        </p>
-      </div>
-
-      <div class="policy-block">
-        <h3>2. Google Drive API Kullanımı ve İzin Kapsamı</h3>
-        <p>
-          Uygulama, yalnızca kullanıcının kendi açık onayı ve isteğiyle Google hesabını bağlaması durumunda Google Drive API (<code>https://www.googleapis.com/auth/drive.file</code>) iznini kullanır.
-        </p>
-        
-        <div class="highlight-box">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+  <main id="ust">
+    <!-- Hero Bölümü -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
           <div>
-            <strong>Sınırlı Erişim Garantisi:</strong> <code>drive.file</code> kapsamı gereği uygulama yalnızca kendi oluşturduğu <strong>AsikarKasiyer_Yedekler</strong> klasörüne ve bu klasör içindeki veritabanı yedek dosyalarına erişebilir. Google Drive hesabınızdaki diğer kişisel dosya, fotoğraf veya klasörlerinizi görüntüleyemez, değiştiremez veya silemez.
+            <div class="pill-row">
+              <span class="pill emerald">🎁 15 Gün Tam Özellikli Ücretsiz Deneme</span>
+              <span class="pill">Windows 7 SP1 — Windows 11 (32/64-Bit)</span>
+            </div>
+            <h1>
+              İnternet Kesilse Bile<br>
+              <span class="grad-text">Milisaniyede Çalışan</span><br>
+              Yeni Nesil Kasa Sistemi.
+            </h1>
+            <p class="hero-desc">
+              Market, bakkal, büfe ve hızlı perakende işletmeleri için özel geliştirilen <strong>Aşikar Hızlı Satış</strong>; eski kasa bilgisayarlarında bile ~1,3 saniyede açılır, barkodu okutunca ürün adını internetten otomatik bulur ve verilerinizi her gece Google Drive'a güvenle yedekler.
+            </p>
+            <div class="hero-cta">
+              <a href="mailto:furkanislam100@gmail.com?subject=A%C5%9Fikar%20H%C4%B1zl%C4%B1%20Sat%C4%B1%C5%9F%20-%20Demo%20ve%20Kurulum%20Talebi" class="btn btn-emerald">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                Ücretsiz Deneme &amp; Demo İste
+              </a>
+              <a href="#ekran-goruntuleri" class="btn btn-ghost">
+                Gerçek Ekranları İncele
+              </a>
+            </div>
+            <div class="hero-checks">
+              <span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                %100 Çevrimdışı SQLite WAL Motoru
+              </span>
+              <span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Akıllı Barkod Tanıma (Open Food Facts)
+              </span>
+              <span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                4 Ayrı Kasa &amp; 20 Resimli Hızlı Buton
+              </span>
+              <span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Tek Tıkla Otomatik Çevrimdışı Kurulum
+              </span>
+            </div>
+          </div>
+
+          <!-- Gerçek Ana Ekran Vitrini -->
+          <div class="win-frame">
+            <div class="win-bar">
+              <div class="win-dots" aria-hidden="true">
+                <i style="background:#EF4444;"></i>
+                <i style="background:#F59E0B;"></i>
+                <i style="background:#10B981;"></i>
+              </div>
+              <span class="win-title">Aşikar Hızlı Satış &amp; Perakende Otomasyonu — Gerçek Uygulama Arayüzü</span>
+              <span style="width:42px;"></span>
+            </div>
+            <button type="button" class="zoom-trigger" data-zoom-src="images/pos-ana-ekran.webp" data-zoom-title="Aşikar Hızlı Satış — Ana Satış Ekranı (POS)">
+              <img src="images/pos-ana-ekran.webp" alt="Aşikar Hızlı Satış Ana Satış Ekranı (POS) Gerçek Arayüzü" width="1348" height="721" fetchpriority="high">
+              <span class="zoom-hint">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                Büyüt
+              </span>
+            </button>
           </div>
         </div>
 
-        <ul class="policy-list">
-          <li><strong>Amaç:</strong> Yerel SQLite veritabanı yedeklerini buluta yüklemek ve olası bilgisayar arızalarında yedekten geri yükleme (restore) yapmak.</li>
-          <li><strong>Üçüncü Taraf Paylaşımı:</strong> Verileriniz hiçbir koşulda üçüncü taraflarla paylaşılmaz, satılmaz veya reklam amacıyla kullanılmaz.</li>
-          <li><strong>Erişim İptali:</strong> Dilediğiniz zaman uygulama içinden Google Drive bağlantısını kesebilir veya <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none; font-weight: 500;">Google Hesap İzinleri</a> sayfasından uygulamanın erişimini tamamen kaldırabilirsiniz.</li>
-        </ul>
-      </div>
-
-      <div class="policy-block">
-        <h3>3. Google API Hizmetleri Kullanıcı Verileri Politikası Uyumu</h3>
-        <p>
-          Aşikar Hızlı Satış'ın Google API'lerinden aldığı bilgilerin kullanımı ve başka herhangi bir uygulamaya aktarımı, Sınırlı Kullanım (Limited Use) gereksinimleri dahil olmak üzere <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none; font-weight: 500;">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na tam olarak uygundur.
-        </p>
-      </div>
-
-      <div class="contact-card">
-        <div class="contact-info">
-          <h3>İletişim &amp; Destek</h3>
-          <p>Gizlilik politikası, veri güvenliği veya uygulama hakkında sorularınız için bizimle iletişime geçebilirsiniz.</p>
+        <!-- Hedef İşletmeler -->
+        <div class="sectors-bar">
+          <span class="sectors-label">Uygun İşletmeler</span>
+          <div class="sectors-list">
+            <span class="sector-tag">Market</span>
+            <span class="sector-tag">Bakkal</span>
+            <span class="sector-tag">Büfe</span>
+            <span class="sector-tag">Tekel Bayii</span>
+            <span class="sector-tag">Kuruyemiş</span>
+            <span class="sector-tag">Şarküteri</span>
+            <span class="sector-tag">Kırtasiye</span>
+            <span class="sector-tag">Manav</span>
+            <span class="sector-tag">Petshop</span>
+            <span class="sector-tag">Züccaciye</span>
+          </div>
         </div>
-        <a href="mailto:furkanislam100@gmail.com" class="btn-mail">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          furkanislam100@gmail.com
-        </a>
       </div>
     </section>
 
+    <!-- Öne Çıkan Rakamlar -->
+    <section class="metrics" aria-label="Temel performans göstergeleri">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-val emerald">~1,3 sn</div>
+            <div class="metric-label">Eski PC'lerde Bile Hızlı Açılış (~6,4 MB)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val indigo">4 Kasa</div>
+            <div class="metric-label">Aynı Anda Bekleyen Müşteri Sepeti</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val amber">20 Slot</div>
+            <div class="metric-label">Resimli Hızlı Satış Butonu</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val sky">15 Gün</div>
+            <div class="metric-label">Tam Özellikli Ücretsiz Deneme</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gerçek Uygulama Ekranları (Sekmeli İnteraktif Galeri) -->
+    <section class="block" id="ekran-goruntuleri">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">Gerçek Uygulama Arayüzü</span>
+          <h2>Sade, Göz Yormayan ve Işık Hızında Tasarım</h2>
+          <p>Aşağıdaki tüm görüntüler Aşikar Hızlı Satış v3'ün doğrudan çalışan gerçek ekranlarından alınmıştır. Detaylı incelemek için ekranlara tıklayıp büyütebilirsiniz.</p>
+        </div>
+
+        <div class="gallery-shell">
+          <div class="gallery-tabs" role="tablist" aria-label="Uygulama ekranları">
+            <button type="button" class="tab-btn" role="tab" aria-selected="true" data-screen="pos">Ana Satış (POS)</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-screen="split">Parçalı Ödeme [F7]</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-screen="barcode">Akıllı Barkod</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-screen="reports">Kasa &amp; Net Kâr [F4]</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-screen="top">En Çok Satılanlar</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-screen="veresiye">Veresiye Defteri [F10]</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-screen="stock">Ürün &amp; Stok [F3]</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-screen="receipt">Canlı Fiş &amp; Yazıcı</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-screen="cloud">Google Drive Yedek</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-screen="ui">Arayüz Ölçekleme</button>
+          </div>
+
+          <div class="gallery-stage">
+            <div class="stage-visual">
+              <div class="win-frame" id="stageFrame">
+                <div class="win-bar">
+                  <div class="win-dots" aria-hidden="true">
+                    <i style="background:#EF4444;"></i>
+                    <i style="background:#F59E0B;"></i>
+                    <i style="background:#10B981;"></i>
+                  </div>
+                  <span class="win-title" id="stageWinTitle">Aşikar Hızlı Satış — Ana Satış Ekranı</span>
+                  <span style="width:42px;"></span>
+                </div>
+                <button type="button" class="zoom-trigger" id="stageZoomBtn" data-zoom-src="images/pos-ana-ekran.webp" data-zoom-title="Aşikar Hızlı Satış — Ana Satış Ekranı (POS)">
+                  <img id="stageImg" src="images/pos-ana-ekran.webp" alt="Aşikar Hızlı Satış Ana Ekranı" loading="lazy">
+                  <span class="zoom-hint">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                    Tam Ekran İncele
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div class="stage-info">
+              <h3 id="stageHeading">Ana Satış Ekranı (4 Kasa + 20 Resimli Hızlı Buton)</h3>
+              <p id="stageDesc">Uzun mesailerde gözü yormayan koyu tema üzerinde barkod okutun, tek tıkla 4 ayrı müşteri sepeti arasında geçiş yapın ve barkodsuz ürünleri resimli butonlarla anında sepete ekleyin.</p>
+              <ul class="stage-points" id="stagePoints">
+                <li>Alt+1..4 ile müşteriyi bekletmeden 4 ayrı kasa sepeti</li>
+                <li>Ekmek, su, manav gibi 20 barkodsuz ürün için resimli hızlı slot</li>
+                <li>5*barkod veya 0,5*ürün şeklinde adetli/gramajlı hızlı satış</li>
+                <li>Space tuşuyla serbest tutar girişi ve çift onaylı ödeme koruması</li>
+              </ul>
+              <button type="button" class="btn btn-primary" id="stageOpenLightbox">
+                Görseli Büyük Aç
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tüm Özellikler (Sorun -> Çözüm) -->
+    <section class="block" id="ozellikler">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">Esnafın Gerçek İhtiyaçlarına Çözüm</span>
+          <h2>Bir Kasada İhtiyacınız Olan Her Şey Tek Programda</h2>
+          <p>Gereksiz karmaşadan arındırılmış, 5 dakikada herkesin öğrenebileceği profesyonel perakende otomasyonu.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feat-card featured">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12"/></svg>
+            </div>
+            <h3>Akıllı Barkod Tanıma (Open Food Facts)</h3>
+            <p>Kayıtlı olmayan bir ürünün barkodunu okuttuğunuzda ürünün adı, markası ve gramajı internetten otomatik gelir. Siz sadece fiyatını yazıp Enter'a basarsınız — hem stoğa kaydolur hem sepete eklenir.</p>
+          </article>
+
+          <article class="feat-card featured">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h3>%100 Çevrimdışı (Offline) Çalışma</h3>
+            <p>Tüm veritabanı doğrudan bilgisayarınızda (SQLite WAL motoru) tutulur. İnternet kopsa bile satış, barkod okutma, fiş yazdırma ve veresiye işlemleri sıfır gecikmeyle devam eder.</p>
+          </article>
+
+          <article class="feat-card featured">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 10h20"/><path d="M6 16h4"/></svg>
+            </div>
+            <h3>Parçalı Ödeme &amp; Para Üstü [F7]</h3>
+            <p>Tek satışta Nakit + Kredi Kartı + Veresiye karışık ödeme alın. Hızlı banknot tuşlarıyla (50 / 100 / 200 / 500 ₺) para üstünü anında hesaplar, kasa kırılımını kuruşu kuruşuna işler.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </div>
+            <h3>4 Ayrı Kasa / Bekleyen Sepet</h3>
+            <p>Müşteri kasadayken "bir şey daha alayım" dediğinde sepetini bozmadan Alt+2 ile Kasa 2'ye geçip arkadaki müşteriyi uğurlayın; dönünce Alt+1'den kaldığınız yerden devam edin.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+            </div>
+            <h3>Çift Modlu Ürün İade &amp; Fiş İptali</h3>
+            <p>Fişten tam/kısmi iade [F4] veya fişsiz barkodla hızlı iade [F11] yapın. Stok otomatik geri artar, veresiye borcundan düşer, ciro ve kâr raporları anında güncellenir.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Dijital Veresiye &amp; Cari Defter [F10]</h3>
+            <p>Sepet doluyken F10 ile tek tuşla veresiye satış yapın; boşken müşteri borç, tahsilat ve iade ekstresini görün. Termal fişte müşterinin kalan borcu da otomatik yazdırılır.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3>Canlı Ciro, Net Kâr &amp; Excel Raporu</h3>
+            <p>Bugün, dün, son 7 gün, bu ay veya özel tarih aralığında Nakit / Kart / Veresiye cirolarınızı, net kârınızı, en çok satanları ve kritik stokları görüp tek tıkla Excel'e aktarın.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            </div>
+            <h3>Çift Katmanlı Otomatik Yedekleme</h3>
+            <p>Son 14 günlük otomatik yerel yedek + belirlediğiniz gece saatinde (ör. 23:00) kendi Google Drive hesabınıza otomatik bulut yedekleme. Yeni bilgisayarda tek tıkla geri yükleyin.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Hata Önleyici Akıllı Kasa Korumaları</h3>
+            <p>Nakit ve Kartta 2 aşamalı güvenli onay, 0,00 ₺ satış engeli, fiyat kutusuna yanlışlıkla barkod okutma koruması (50.000 ₺ üstü engel / 5.000 ₺ üstü çift onay) ve tekil çalışma güvencesi.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3>Hazır Katalog &amp; Anlık Fiyat Tanımlama</h3>
+            <p>Fiyatı girilmemiş (0,00 ₺) ürün ilk okutulduğunda otomatik Fiyat Güncelleme penceresi açılır; fiyatı yazıp Enter'a basın, kalıcı kaydolsun. [F2] Fiyat Gör ile sepeti bozmadan fiyat sorgulayın.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"/></svg>
+            </div>
+            <h3>Kişiselleştirilebilir Arayüz &amp; Ölçekleme</h3>
+            <p>Ana ekran yazı boyutunu canlı önizleme ile %85 – %145 arasında büyütün; kullanmadığınız butonları gizleyin, kalan butonlar ekrana otomatik ölçeklensin.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Windows 7 – 11 Tam Uyum &amp; Hafif Mimari</h3>
+            <p>Ağır WebView2/Chromium veya veritabanı sunucusu içermez. Tek dosyalık Türkçe kurulum sihirbazı, internetsiz PC'de bile .NET 4.8 ve Windows 7 TLS 1.2 ayarlarını otomatik kurar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Klavye Kısayolları & Donanım Uyumluluğu -->
+    <section class="block" id="donanim">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">Hız &amp; Donanım Uyumu</span>
+          <h2>Faresiz Tam Hakimiyet, Mevcut Donanımınızla Tak-Çalıştır</h2>
+          <p>Yeni bilgisayar veya özel yazıcı masrafına gerek yok — elinizdeki standart donanımlarla dakikalar içinde satışa başlayın.</p>
+        </div>
+
+        <div class="split-grid">
+          <div class="panel-card">
+            <h3>Hızlı Klavye Kısayolları</h3>
+            <p class="panel-sub">Yoğun saatlerde elinizi fareden kaldırıp vakit kaybetmeden tüm kasa işlemlerini yönetin.</p>
+            <div class="keys-grid">
+              <div class="key-item"><kbd>F1</kbd>Barkod Okuyucu Odağı</div>
+              <div class="key-item"><kbd>F2</kbd>Fiyat Gör (Müşteri Sorgu)</div>
+              <div class="key-item"><kbd>F3</kbd>Ürün &amp; Stok Yönetimi</div>
+              <div class="key-item"><kbd>F4</kbd>Kasa, Kâr &amp; Satış Raporları</div>
+              <div class="key-item"><kbd>F5</kbd>Nakit Ödeme (Çift Onaylı)</div>
+              <div class="key-item"><kbd>F6</kbd>Kredi Kartı Ödeme</div>
+              <div class="key-item"><kbd>F7</kbd>Parçalı Ödeme &amp; Para Üstü</div>
+              <div class="key-item"><kbd>F8</kbd>Son Fişi Tekrar Yazdır</div>
+              <div class="key-item"><kbd>F9</kbd>Yönetim &amp; Donanım Ayarları</div>
+              <div class="key-item"><kbd>F10</kbd>Veresiye Satış / Defter</div>
+              <div class="key-item"><kbd>F11</kbd>Fişsiz Hızlı Ürün İadesi</div>
+              <div class="key-item"><kbd>Space</kbd>Serbest Fiyat Girişi</div>
+              <div class="key-item"><kbd>Alt+1..4</kbd>4 Ayrı Kasa Arası Geçiş</div>
+              <div class="key-item"><kbd>ESC</kbd>İptal / Geri / Temizle</div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3>Donanım &amp; Sistem Gereksinimleri</h3>
+            <p class="panel-sub">Eski Windows 7 kasalardan en güncel Windows 11 sistemlere kadar kararlı performans.</p>
+            <ul class="hw-list">
+              <li>
+                <span class="hw-badge">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/></svg>
+                </span>
+                <div>
+                  <strong>Tüm USB / Kablosuz Barkod Okuyucular</strong>
+                  <span>Ek sürücü veya kurulum gerektirmeden tak-çalıştır uyum.</span>
+                </div>
+              </li>
+              <li>
+                <span class="hw-badge">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                </span>
+                <div>
+                  <strong>58 mm &amp; 80 mm Termal Fiş Yazıcılar + Para Çekmecesi</strong>
+                  <span>Epson, Bixolon, Xprinter, Hugin, Sunmi vb. standart ESC/POS yazıcılar, otomatik kağıt kesme, para çekmecesi açma ve donanımsız canlı fiş önizleme.</span>
+                </div>
+              </li>
+              <li>
+                <span class="hw-badge">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </span>
+                <div>
+                  <strong>Windows 7 SP1, 8, 8.1, 10 ve 11 (32-Bit &amp; 64-Bit)</strong>
+                  <span>Yalnızca ~6,4 MB uygulama ayak izi, 3.000+ üründe bile titremesiz (DoubleBuffered) akıcı tablolar ve sıfır RAM şişmesi.</span>
+                </div>
+              </li>
+              <li>
+                <span class="hw-badge">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </span>
+                <div>
+                  <strong>Tek Tıkla Tam Otomatik Çevrimdışı Kurulum</strong>
+                  <span>Eksikse Microsoft .NET Framework 4.8 ve Windows 7 TLS 1.2 ayarlarını kendi içinden otomatik kurar; güncelleme ve kaldırmada müşteri veritabanını %100 korur.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sık Sorulan Sorular -->
+    <section class="block" id="sss">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">Merak Edilenler</span>
+          <h2>Sık Sorulan Sorular</h2>
+          <p>Kurulum, donanım uyumu, internet ihtiyacı ve deneme sürümü hakkında en çok sorulan sorular.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" name="faq" open>
+            <summary>
+              İnternet giderse satış yapamayacak mıyım?
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-body">
+              Hayır. Program %100 bilgisayarınızda yerel (SQLite) olarak çalışır. İnternet kopsa bile satış, barkod okutma, veresiye takibi ve fiş yazdırma hiç durmadan devam eder. İnternet yalnızca yeni ürün adını otomatik bulma ve gece Google Drive yedeklemesi için kullanılır.
+            </div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              Bilgisayarım eski ve Windows 7 kurulu; kasar mı, yeni PC almam gerekir mi?
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-body">
+              Yeni bilgisayar almanıza hiç gerek yok. Aşikar Hızlı Satış; Windows 7 SP1'den Windows 11'e kadar hem 32-bit hem 64-bit tüm bilgisayarlarda tam uyumlu çalışır. Ağır tarayıcı motorları (WebView2/Chromium) ve büyük veritabanı sunucuları içermediği için eski kasa bilgisayarlarında bile ~1,3 saniyede açılır ve gün boyu kasmaz.
+            </div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              Mevcut barkod okuyucum ve termal fiş yazıcım çalışır mı?
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-body">
+              Evet. Piyasadaki tüm USB ve kablosuz barkod okuyucularla tak-çalıştır çalışır. 58 mm ve 80 mm tüm standart ESC/POS termal fiş yazıcıları ve otomatik para çekmeceleri tam desteklenir.
+            </div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              Kurulumu zor mu, internet veya teknik bilgi gerekiyor mu?
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-body">
+              Hayır. Tek kurulum dosyasına çift tıklamanız yeterlidir. Kurulum sihirbazı tamamen Türkçedir; bilgisayarda .NET Framework 4.8 eksikse internet olmadan kendi içinden otomatik kurar, Windows 7 TLS 1.2 güvenlik ayarlarını yapar ve masaüstü kısayolunu hazırlar.
+            </div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              Kullanımı zor mu, çalışanım kolayca öğrenebilir mi?
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-body">
+              Çok sade tasarlanmıştır; barkodu okutup Nakit [F5] veya Kart [F6] tuşuna basmak yeterlidir. Çift aşamalı onay ve absürt fiyat koruması sayesinde hatalı işlem riski en aza indirilmiştir. 5 dakikada herkes rahatlıkla kullanabilir.
+            </div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              Satın almadan önce deneyebilir miyim? Lisans seçenekleri nelerdir?
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-body">
+              Elbette. 15 günlük tam özellikli ücretsiz deneme sürümüyle kendi dükkanınızda bizzat kullanıp test edebilirsiniz. Memnun kalırsanız yıllık abonelik veya tek seferlik ömür boyu lisans seçeneklerinden dilediğinizle devam edebilirsiniz.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15 Gün Ücretsiz Deneme CTA -->
+    <section class="block" style="padding-top: 24px;">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>15 Gün Ücretsiz Deneyin, Farkı Kasanızda Görün.</h2>
+            <p>Kendi bilgisayarınızda ücretsiz kurulum ve 3 dakikalık canlı demo için hemen bizimle iletişime geçin.</p>
+          </div>
+          <a href="mailto:furkanislam100@gmail.com?subject=A%C5%9Fikar%20H%C4%B1zl%C4%B1%20Sat%C4%B1%C5%9F%20-%2015%20G%C3%BCn%20%C3%9Ccretsiz%20Deneme%20ve%20Demo" class="btn btn-emerald" style="padding: 14px 26px; font-size: 1rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            furkanislam100@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resmi Gizlilik Politikası (Google OAuth & Limited Use Uyumlu) -->
+    <section class="block" id="gizlilik-politikasi">
+      <div class="container">
+        <div class="privacy-card">
+          <div class="privacy-header">
+            <h2>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Gizlilik Politikası
+            </h2>
+            <span class="last-updated">Son Güncelleme: Aralık 2026</span>
+          </div>
+
+          <div class="policy-block">
+            <h3>1. Veri Toplama ve Yerel Depolama</h3>
+            <p>
+              Aşikar Hızlı Satış &amp; Perakende Otomasyonu, "önce yerel" (local-first) mimariyle çalışır. Ürünleriniz, satış kayıtlarınız, stok hareketleriniz, kâr raporlarınız ve müşteri/veresiye bilgileriniz yalnızca sizin bilgisayarınızdaki yerel SQLite veritabanında tutulur. Geliştiriciye ait herhangi bir harici sunucuya ticari veya kişisel veri aktarımı yapılmaz.
+            </p>
+          </div>
+
+          <div class="policy-block">
+            <h3>2. Google Drive API Kullanımı ve İzin Kapsamı</h3>
+            <p>
+              Uygulama, yalnızca kullanıcının kendi açık onayı ve isteğiyle Google hesabını bağlaması durumunda Google Drive API (<code>https://www.googleapis.com/auth/drive.file</code>) iznini kullanır.
+            </p>
+
+            <div class="highlight-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <div>
+                <strong>Sınırlı Erişim Garantisi:</strong> <code>drive.file</code> kapsamı gereği uygulama yalnızca kendi oluşturduğu <strong>AsikarKasiyer_Yedekler</strong> klasörüne ve bu klasör içindeki veritabanı yedek dosyalarına erişebilir. Google Drive hesabınızdaki diğer kişisel dosya, fotoğraf veya klasörlerinizi görüntüleyemez, değiştiremez veya silemez.
+              </div>
+            </div>
+
+            <ul class="policy-list">
+              <li><strong>Amaç:</strong> Yerel SQLite veritabanı yedeklerini buluta yüklemek ve olası bilgisayar arızalarında yedekten geri yükleme (restore) yapmak.</li>
+              <li><strong>Üçüncü Taraf Paylaşımı:</strong> Verileriniz hiçbir koşulda üçüncü taraflarla paylaşılmaz, satılmaz veya reklam amacıyla kullanılmaz.</li>
+              <li><strong>Erişim İptali:</strong> Dilediğiniz zaman uygulama içinden Google Drive bağlantısını kesebilir veya <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Hesap İzinleri</a> sayfasından uygulamanın erişimini tamamen kaldırabilirsiniz.</li>
+            </ul>
+          </div>
+
+          <div class="policy-block">
+            <h3>3. Google API Hizmetleri Kullanıcı Verileri Politikası Uyumu</h3>
+            <p>
+              Aşikar Hızlı Satış'ın Google API'lerinden aldığı bilgilerin kullanımı ve başka herhangi bir uygulamaya aktarımı, Sınırlı Kullanım (Limited Use) gereksinimleri dahil olmak üzere <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na tam olarak uygundur.
+            </p>
+          </div>
+
+          <div class="policy-block">
+            <h3>4. İsteğe Bağlı Çevrimiçi Barkod Sorgulama (Open Food Facts)</h3>
+            <p>
+              Yerel veritabanınızda bulunmayan bir barkod okutulduğunda, özellik ayarlardan aktifse yalnızca ilgili barkod numarası halka açık Open Food Facts ürün kataloğuna sorgulanır. Bu istekte işletmenize, müşterilerinize veya satışlarınıza dair hiçbir kişisel ya da ticari bilgi gönderilmez. Bu özellik dilediğiniz zaman <em>Ayarlar &gt; Ürün ve Stok</em> bölümünden kapatılabilir.
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-info">
+              <h3>İletişim &amp; Destek</h3>
+              <p>Gizlilik politikası, veri güvenliği, deneme sürümü veya kurulum hakkında sorularınız için bizimle iletişime geçebilirsiniz.</p>
+            </div>
+            <a href="mailto:furkanislam100@gmail.com" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              furkanislam100@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
+  <!-- Alt Bilgi -->
   <footer>
-    <p>&copy; 2026 Aşikar Hızlı Satış &amp; Perakende Otomasyonu. Tüm hakları saklıdır.</p>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Aşikar Hızlı Satış &amp; Perakende Otomasyonu (Aşikar Yazılım). Tüm hakları saklıdır.</p>
+      <div class="footer-links">
+        <a href="#ekran-goruntuleri">Ekran Görüntüleri</a>
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#gizlilik-politikasi">Gizlilik Politikası</a>
+        <a href="mailto:furkanislam100@gmail.com">İletişim</a>
+      </div>
+    </div>
   </footer>
 
+  <!-- Tam Ekran Görsel İnceleme Penceresi -->
+  <dialog class="lightbox" id="imgLightbox" closedby="any" aria-labelledby="lbTitle">
+    <div class="lb-head">
+      <span class="lb-title" id="lbTitle">Ekran Görüntüsü</span>
+      <button type="button" class="lb-close" id="lbClose">Kapat [ESC]</button>
+    </div>
+    <div class="lb-body">
+      <img id="lbImg" src="" alt="Büyütülmüş ekran görüntüsü">
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      const SCREENS = {
+        pos: {
+          img: "images/pos-ana-ekran.webp",
+          winTitle: "Aşikar Hızlı Satış — Ana Satış Ekranı (POS)",
+          heading: "Ana Satış Ekranı (4 Kasa + 20 Resimli Hızlı Buton)",
+          desc: "Uzun mesailerde gözü yormayan koyu tema üzerinde barkod okutun, tek tıkla 4 ayrı müşteri sepeti arasında geçiş yapın ve barkodsuz ürünleri resimli butonlarla anında sepete ekleyin.",
+          compact: false,
+          points: [
+            "Alt+1..4 ile müşteriyi bekletmeden 4 ayrı kasa sepeti",
+            "Ekmek, su, manav gibi 20 barkodsuz ürün için resimli hızlı slot",
+            "5*barkod veya 0,5*ürün şeklinde adetli/gramajlı hızlı satış",
+            "Space tuşuyla serbest tutar girişi ve çift onaylı ödeme koruması"
+          ]
+        },
+        split: {
+          img: "images/parcali-odeme.webp",
+          winTitle: "Parçalı Ödeme & Para Üstü Hesaplayıcı [F7]",
+          heading: "Parçalı Ödeme & Hızlı Banknot Para Üstü [F7]",
+          desc: "Müşteri ödemenin bir kısmını kartla, kalanını nakit veya veresiye yapmak istediğinde kasa asla karışmaz; hızlı banknot tuşlarıyla para üstü anında hesaplanır.",
+          compact: true,
+          points: [
+            "Tek satışta Nakit + Kredi Kartı + Veresiye karışık tahsilat",
+            "+50 / +100 / +200 / +500 ₺ hızlı banknot tuşları",
+            "Gün sonu raporunda her ödeme türü kendi hesabına kuruşu kuruşuna işlenir",
+            "Veresiye payı yalnızca ilgili müşterinin borcuna eklenir"
+          ]
+        },
+        barcode: {
+          img: "images/akilli-barkod.webp",
+          winTitle: "Akıllı Barkod Tanıma — Otomatik Ürün Girişi",
+          heading: "Barkodu Okutun, Ürün Adı Otomatik Gelsin!",
+          desc: "Sistemde kayıtlı olmayan yeni bir ürün geldiğinde adını tek tek yazmakla uğraşmayın. Open Food Facts entegrasyonu ürün adını, markasını ve gramajını otomatik hazırlar.",
+          compact: true,
+          points: [
+            "Kayıtlı olmayan barkodda internetten otomatik isim ve gramaj bulma",
+            "Yalnızca satış fiyatını yazıp Enter'a basarak kalıcı kayıt ve sepete ekleme",
+            "Aynı barkodun çift kaydedilmesini anında engelleme",
+            "0,00 ₺ katalog ürünlerinde ilk okutmada anında fiyat tanımlama"
+          ]
+        },
+        reports: {
+          img: "images/kasa-kar-rapor.webp",
+          winTitle: "Mali Merkez [F4] — Kasa Raporları ve Satış Geçmişi",
+          heading: "Canlı Ciro, Maliyet, Net Kâr & Fiş İadesi [F4]",
+          desc: "Akşam dükkanı kapatırken nakit, kart ve veresiye cirolarınızla birlikte gerçek net kârınızı tek ekranda görün; eski fişlerden tam veya kısmi ürün iadesi alın.",
+          compact: false,
+          points: [
+            "Bugün, dün, son 7 gün, bu ay veya özel tarih aralığı filtreleri",
+            "Seçili fişin kalem detayları, fiş tekrar yazdırma ve çift iade korumalı iptal",
+            "İadede stok otomatik geri artar, ciro ve net kâr anında güncellenir",
+            "Tek tıkla muhasebe uyumlu Excel çıktısı"
+          ]
+        },
+        top: {
+          img: "images/en-cok-satanlar.webp",
+          winTitle: "Mali Merkez [F4] — En Çok Satılan Ürünler",
+          heading: "En Çok Satılanlar ve Kârlılık Analizi",
+          desc: "Hangi ürünün raflardan en hızlı tükendiğini, en çok ciro ve en yüksek net kâr getirdiğini kategori ve ödeme türüne göre anında sıralayın.",
+          compact: false,
+          points: [
+            "Lider ürün, toplam satılan adet, ciro ve net kâr özet kartları",
+            "Kategori ve ödeme türü bazlı detaylı filtreleme",
+            "Her ürünün toplam cirodaki yüzdelik payını canlı görme",
+            "Doğrudan Excel'e aktarım desteği"
+          ]
+        },
+        veresiye: {
+          img: "images/veresiye-defteri.webp",
+          winTitle: "Dijital Veresiye & Cari Hesap Defteri [F10]",
+          heading: "Dijital Veresiye Defteri & Müşteri Ekstresi [F10]",
+          desc: "Kayıp kağıt defterlere ve karışan hesaplara son! Müşteri borç, ara tahsilat ve iade hareketlerini tarih saat detayıyla anında takip edin.",
+          compact: false,
+          points: [
+            "Toplam piyasa alacağı ve borçlu müşteri sayısı canlı özeti",
+            "İsim veya telefon numarasıyla anlık müşteri arama",
+            "Borç, tahsilat ve iade hareketlerinin satır satır ekstresi",
+            "Termal bilgi fişinde müşterinin güncel kalan borcunun otomatik yazdırılması"
+          ]
+        },
+        stock: {
+          img: "images/urun-stok.webp",
+          winTitle: "Ürün ve Stok Yönetimi [F3]",
+          heading: "Hızlı Katalog, Maliyet & Kritik Stok Yönetimi [F3]",
+          desc: "3.000+ ürünlü geniş kataloglarda bile titremesiz (DoubleBuffered) çalışan akıcı tabloda ürün fiyatlarını, maliyetlerini, stoklarını ve 20 hızlı slotu kolayca yönetin.",
+          compact: false,
+          points: [
+            "Barkod, ürün adı veya kategoriye göre milisaniyede filtreleme",
+            "Kritik stok seviyesine düşen ürünlerin anında tespiti",
+            "Alış maliyeti ve satış fiyatı takibiyle doğru net kâr hesabı",
+            "Satıra çift tıklayarak saniyeler içinde fiyat ve stok güncelleme"
+          ]
+        },
+        receipt: {
+          img: "images/canli-fis-yazici.webp",
+          winTitle: "Yönetim ve Ayarlar [F9] — Canlı Fiş Önizleme & Yazıcı",
+          heading: "Donanımsız Canlı Termal Fiş Önizleme & Yazıcı [F9]",
+          desc: "58 mm ve 80 mm termal fiş yazıcılarınızı yapılandırın, mağaza başlığı ve teşekkür notunuzu yazıcı bağlı olmadan canlı önizlemede anında görün.",
+          compact: false,
+          points: [
+            "58 mm ve 80 mm ESC/POS termal yazıcılarla tam uyum",
+            "Nakit satışlarda ve nakit iadelerde otomatik para çekmecesi açma",
+            "Fiş bitiminde otomatik kağıt kesme (Auto-Cut) desteği",
+            "Sanal ESC/POS testi (PNG) ile yazıcı almadan tasarım kontrolü"
+          ]
+        },
+        cloud: {
+          img: "images/bulut-yedekleme.webp",
+          winTitle: "Yönetim ve Ayarlar [F9] — Google Drive Otomatik Bulut Yedekleme",
+          heading: "Google Drive Otomatik Bulut Yedekleme",
+          desc: "Bilgisayar arızalansa bile emeğiniz kaybolmaz. Belirlediğiniz gece saatinde veritabanınız kendi Google Drive hesabınıza otomatik yedeklenir.",
+          compact: false,
+          points: [
+            "Her gece otomatik yedek (PC kapalıysa ertesi gün ilk açılışta telafi)",
+            "Son 30 gün saklama ve tek tıkla eski yedek temizliği",
+            "Yeni bilgisayarda buluttaki yedeği seçip tek tıkla geri yükleme",
+            "Sınırlı drive.file izni ile maksimum gizlilik ve güvenlik"
+          ]
+        },
+        ui: {
+          img: "images/arayuz-ozellestirme.webp",
+          winTitle: "Yönetim ve Ayarlar [F9] — Arayüz, Yazı Boyutu ve Butonlar",
+          heading: "Kişiselleştirilebilir Arayüz & Yazı Ölçekleme",
+          desc: "Ekran yazıları küçük geliyorsa canlı önizleme ile büyütün; kullanmadığınız ödeme veya menü butonlarını gizleyerek ekranı tamamen kendi çalışma düzeninize göre sadeleştirin.",
+          compact: false,
+          points: [
+            "%85 – %145 arası canlı önizlemeli ana ekran yazı boyutu ayarı",
+            "Kullanılmayan butonları tek tıkla gizleme (kalan butonlar otomatik ölçeklenir)",
+            "Her ekran çözünürlüğü ve Windows DPI ölçeklemesine tam uyum",
+            "Kasalarda bekleyen ürün varken ayar değişikliğinde güvenlik koruması"
+          ]
+        }
+      };
+
+      const tabs = document.querySelectorAll(".tab-btn");
+      const stageFrame = document.getElementById("stageFrame");
+      const stageWinTitle = document.getElementById("stageWinTitle");
+      const stageImg = document.getElementById("stageImg");
+      const stageZoomBtn = document.getElementById("stageZoomBtn");
+      const stageHeading = document.getElementById("stageHeading");
+      const stageDesc = document.getElementById("stageDesc");
+      const stagePoints = document.getElementById("stagePoints");
+      const stageOpenLightbox = document.getElementById("stageOpenLightbox");
+
+      function selectScreen(key) {
+        const data = SCREENS[key];
+        if (!data) return;
+        tabs.forEach((btn) => {
+          btn.setAttribute("aria-selected", btn.dataset.screen === key ? "true" : "false");
+        });
+        stageFrame.classList.toggle("compact", Boolean(data.compact));
+        stageWinTitle.textContent = data.winTitle;
+        stageImg.src = data.img;
+        stageImg.alt = data.heading;
+        stageZoomBtn.dataset.zoomSrc = data.img;
+        stageZoomBtn.dataset.zoomTitle = data.winTitle;
+        stageHeading.textContent = data.heading;
+        stageDesc.textContent = data.desc;
+        stagePoints.innerHTML = "";
+        data.points.forEach((pt) => {
+          const li = document.createElement("li");
+          li.textContent = pt;
+          stagePoints.appendChild(li);
+        });
+      }
+
+      tabs.forEach((btn) => {
+        btn.addEventListener("click", () => selectScreen(btn.dataset.screen));
+      });
+
+      // Lightbox Dialog
+      const lightbox = document.getElementById("imgLightbox");
+      const lbImg = document.getElementById("lbImg");
+      const lbTitle = document.getElementById("lbTitle");
+      const lbClose = document.getElementById("lbClose");
+
+      function openLightbox(src, title) {
+        lbImg.src = src;
+        lbImg.alt = title;
+        lbTitle.textContent = title;
+        if (typeof lightbox.showModal === "function") {
+          lightbox.showModal();
+        } else {
+          window.open(src, "_blank", "noopener");
+        }
+      }
+
+      document.querySelectorAll(".zoom-trigger").forEach((el) => {
+        el.addEventListener("click", () => {
+          openLightbox(el.dataset.zoomSrc, el.dataset.zoomTitle);
+        });
+      });
+
+      stageOpenLightbox.addEventListener("click", () => {
+        openLightbox(stageZoomBtn.dataset.zoomSrc, stageZoomBtn.dataset.zoomTitle);
+      });
+
+      lbClose.addEventListener("click", () => lightbox.close());
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) lightbox.close();
+      });
+
+      // Mobile Navigation Toggle
+      const mobileBtn = document.getElementById("mobileMenuBtn");
+      const mobileNav = document.getElementById("mobileNav");
+      mobileBtn.addEventListener("click", () => {
+        const isOpen = mobileNav.classList.toggle("open");
+        mobileBtn.setAttribute("aria-expanded", String(isOpen));
+      });
+      mobileNav.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          mobileNav.classList.remove("open");
+          mobileBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
